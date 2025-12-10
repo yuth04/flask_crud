@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<h1 class="mb-4">Intelli App Dashboard</h1>
+<p class="lead">Welcome to your Flask CRUD System</p>
+
+<div class="row">
+
+  <div class="col-md-4 mb-2">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Users</h5>
+        <p class="card-text">Manage registered users.</p>
+        <a href="{{ url_for('users_page') }}" class="btn btn-dark">View Users</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-2">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Products</h5>
+        <p class="card-text">Manage catalog items.</p>
+        <a href="{{ url_for('products_page') }}" class="btn btn-dark">View Products</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4 mb-2">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title">Orders</h5>
+        <p class="card-text">Manage purchases.</p>
+        <a href="{{ url_for('orders_page') }}" class="btn btn-dark">View Orders</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+{% endblock %}
